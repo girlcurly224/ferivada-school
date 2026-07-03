@@ -1,0 +1,480 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+}
+h1,h2,h3 {
+    font-family: "Joan", serif;
+    font-weight: 400;
+    font-size: 23px;
+}
+p {
+    line-height: 1.5;
+}
+
+header {
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+}
+nav {
+    width: 90%;
+    margin: auto;
+    padding-top: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+nav a{
+    font-family: "Lato", sans-serif;
+    font-size: 25px;
+     color: white;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 65px;
+    margin: 0;
+    padding: 0;
+}
+
+#strand{
+    height: 333px;
+}
+
+#strand img{ 
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+    opacity: 90%;
+}
+
+#headerhome {
+    background-image: url("kordi_vahle-sunset-3726030_1920.jpg");  
+    opacity:75%;
+}
+#headerv {
+    background-image: url("parker-hilton-sUJ5v0oK2Vs-unsplash.jpg"); 
+    background-size: cover;
+    background-position: center 80%;
+}
+
+#headerc {
+    background-image: url("brillant.PNG");  
+}
+
+#intro {
+   background-color: #D6C6B8;
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+   gap: 100px;
+   padding: 15%;
+}
+
+#intro-tekst {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+#lijn1 {
+     width: 1px;
+    height: 107px;
+    background-color: rgb(100, 85, 75);
+}
+
+#hartblok {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#vrouwbeeld{
+    width: 40%;
+}
+
+#vrouwbeeld img {
+    width: 100%;
+}
+
+#hartcoaching {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#hartcoaching h2 {
+    margin: 0;
+}
+
+#hartuitleg {
+    align-items: flex-start;
+    display: flex;
+    gap: 70px;
+    border-left: 1px solid black;
+}
+
+#hartuitleg p{
+    width: 700px;
+}
+
+#onder{
+    margin-top: 11px;
+}
+
+
+.contactknop {
+    margin-top: 15px;
+    width: fit-content;
+    padding: 7px;
+    color: black;
+    text-decoration: none;
+    border: 1px solid black;
+
+}
+
+
+#samen {
+    background-color: #CFAFA3;
+    width: 100%;
+    padding: 15%;
+    display: flex;
+    padding-right: 0;
+    gap: 10%;
+}
+
+
+#list h2 {
+    margin-bottom: 60px;
+}
+
+#list {
+    width: 35%;
+    text-align: right;
+}
+
+#list ul {
+    list-style-type: none;
+    gap: 20px;
+     display: flex;
+    flex-direction: column;
+   
+}
+
+#breathe{
+    background-image: url(Capture.PNG);
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+
+#leeg {
+    height: 300px;
+  background-color: #D6C6B8;
+}
+
+footer {
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+     justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 30px;
+}
+
+footer ul {
+    list-style-type: none;
+    display: flex;
+    gap: 65px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#footerhome {
+    background-image: url("pierre.jpg");
+    opacity:87%;
+}
+
+#footerv {
+    background-image: url("wal_172619-wave-8253292_1920.jpg");
+
+}
+
+#footerc {
+    background-image: url("arbre.png");
+}
+
+#visie {
+    background-color:#E8DDD0;
+    background-image: url("streepee\ \(1\).png");
+    background-image: opacity ;
+    background-size: 67%;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-top: 50px;
+    padding-bottom: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 720px;
+}
+
+#visietekst {
+    width: 60%;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+}
+#visietekst h2{
+    padding-top: 50;
+}
+
+
+#overmij{ background-color: #e6b99d;
+    padding-top: 200px;
+    padding-bottom:270px;
+    padding-left: 130px;
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;}
+
+
+    
+    #overmijtekst{
+    text-align: left;
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+lijnen {
+    display: flex;
+    gap: 8px;
+}
+
+#lijn3  {  width: 1px;
+    height: 35px;
+    gap: 10px;
+    background-color: rgb(100, 85, 75);
+}
+#lijn4 {
+    width: 1px;
+    height: 35px;
+    background-color: rgb(100, 85, 75);
+}
+
+#vogel {
+    margin-left: auto;
+}
+#vogel img {
+    width: 430px;
+    height: 560px;
+    display: block;
+}
+#contactp {
+    background-color: #F3E8E5;
+    padding-top: 80px;
+    padding-bottom: 200px;
+}
+
+#contactp > h2 {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#contactinhoud {
+    width: 80%;
+    margin: 10% auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#tarieven {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#cc {
+    width: 45%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+#contactgegevens {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#lijn5,lijn6 {
+    width: 1px;
+    height: 120px;
+    background-color: rgb(100, 85, 75);
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.regel {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input,text {
+    background-color: #F5D6CD;
+    border: none;
+    padding: 12px;
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+}
+
+text {
+    height: 120px;
+}
+
+input[type="submit"] {
+    width: fit-content;
+    border: 1px solid black;
+    background-color: transparent;
+    padding: 8px;
+}
+
+input[name=bericht]{
+    height: 200px;
+}
+
+#attest {
+    background-color: #F5D6CD;
+    padding-top: 170px;
+    padding-bottom: 145px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#lil {
+    width: 360px;
+    height: 430px;
+    display: block;
+}
+#groot{  
+    width: 600px;
+    height: 430px;
+    display: block;
+}
+
+@media screen and (max-width: 1050px){
+    #attest{
+        flex-direction: column;
+    }
+
+    #attest img{
+        width: 70%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 600px){
+#intro-tekst {
+    width: 100%;
+}
+
+ #hartblok {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    #vrouwbeeld,
+    #hartcoaching {
+        width: 80%;
+    }
+
+    #vrouwbeeld{
+        width: 55%;
+    }
+
+    #visietekst{
+        margin-top: 15px;
+    }
+
+     #breathe {
+        width: 100%;
+        background-image: url("breathe\,replace.PNG");
+        background-size: cover;
+        background-position: center;
+    }
+
+    nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+nav ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+  
+#overmij {
+    padding-left: 8%;
+    padding-right: 0;
+    display: flex;
+    align-items: stretch;
+    gap: 5%;
+}
+
+#overmijtekst {
+    width: 70%;
+    text-align: left;
+}
+
+#vogel {
+    width: 25%;
+    margin-left: auto;
+    background-image: url("vogel\,replace.PNG");
+    background-size: cover;
+    background-position: center;
+}
+
+#vogel img {
+    display: none;
+}
+
+
+}
+
+
+
+
+
+
